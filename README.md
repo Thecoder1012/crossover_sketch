@@ -147,6 +147,4 @@ Everything is saved in the `--out` folder:
 
 ## 🙏 Acknowledgements
 
-The score-distillation code is adapted from [Stroke of Surprise](https://stroke-of-surprise.github.io/), which adapts
-[calligraph](https://github.com/colormotor/calligraph) by Daniel Berio. This work is supported by the Arts and
-Humanities Research Council (AHRC) through the CoSTAR National Lab (AH/Y001060/1).
+This work is supported by the Arts and Humanities Research Council (AHRC) through the CoSTAR National Lab.
