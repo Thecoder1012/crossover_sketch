@@ -33,6 +33,11 @@
   <img src="https://img.shields.io/badge/PyTorch-2.1%2B-E2675B?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch 2.1+">
   <img src="https://img.shields.io/badge/Hugging%20Face-Models-E59F39?style=for-the-badge&logo=huggingface&logoColor=white" alt="Models from Hugging Face">
 </p>
+<p align="center">
+  <a href="https://github.com/Thecoder1012/crossover_sketch/stargazers"><img src="https://img.shields.io/github/stars/Thecoder1012/crossover_sketch?style=social" alt="GitHub stars"></a>
+  <br>
+  <sub>If you find Crossover Sketching useful (or it simply made you smile), a ⭐ would make our day!</sub>
+</p>
 
 <p align="center">
   <img src="assets/deer.gif" width="820" alt="A fish and a dog give their strokes to a deer">
